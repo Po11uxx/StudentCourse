@@ -1,5 +1,4 @@
-# Lab 3: Java RMI Student Registration System
-
+# Lab 3: Remote Method Invocation
 ## Overview
 
 This project converts the Lab 2 student registration system into a distributed architecture using Java RMI.
